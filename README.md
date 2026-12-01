@@ -1,5 +1,9 @@
 # BrewByte Learning Portal
 
+**[Open the live BrewByte portal](https://jdmc-services.github.io/brewbyte-risk-management-lab/)** · [Browse all 30 Technology Fluency topics](https://jdmc-services.github.io/technology-fluency-30-days/) · [Open Technology guided demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/)
+
+Read the explanations and complete activities on the live sites. This repository contains their source files and supporting documentation.
+
 Welcome to the BrewByte Learning Portal, a free, interactive learning environment designed to help students develop practical technology and cybersecurity skills.
 
 BrewByte Coffee is a fictional startup used throughout the lessons to demonstrate how technology supports business operations, protects information, and enables better decisions.
@@ -13,9 +17,20 @@ For students, career changers, educators, and professionals practicing how to co
 
 ## Start here
 
-- **Learners:** Begin with [Computer & Technology Fundamentals](brewbyte-technology-learning-lab.html).
-- **Cybersecurity learners:** Explore the [portal homepage](index.html) and choose a risk or governance activity.
+- **Learners:** Begin with [Computer & Technology Fundamentals](https://jdmc-services.github.io/brewbyte-risk-management-lab/brewbyte-technology-learning-lab.html).
+- **Cybersecurity learners:** Explore the [portal homepage](https://jdmc-services.github.io/brewbyte-risk-management-lab/) and choose a risk or governance activity.
 - **Educators and reviewers:** Evaluate the learner's reasoning and evidence rather than completion alone.
+
+## How the learning sites fit together
+
+| Your goal | Where to go |
+|---|---|
+| Understand the technology and supporting components | [Technology Fluency: 30 Essential Topics](https://jdmc-services.github.io/technology-fluency-30-days/) |
+| Follow a provider-to-premises-to-SOC demonstration | [Open Technology visual walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html) |
+| Apply concepts to a fictional business | [BrewByte activities](https://jdmc-services.github.io/brewbyte-risk-management-lab/) |
+| Document your own learning for a portfolio | [Build your GitHub portfolio](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html) |
+
+Progress is specific to each activity and browser; these sites do not share a learner account or synchronized results.
 
 ## Suggested portfolio exercise
 
