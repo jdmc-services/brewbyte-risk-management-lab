@@ -1,0 +1,7 @@
+[
+  {"id":"A","cost":1500,"name":"Validate recovery","reason":"Locate bottlenecks before committing more funds","limit":"Investigation alone leaves the recovery gap open."},
+  {"id":"B","cost":7500,"name":"Improve procedures and retest","reason":"Reduce manual delays while retaining budget flexibility","limit":"Workflow changes may leave capacity constraints unresolved."},
+  {"id":"C","cost":11500,"name":"Upgrade recovery and schedule recurring tests","reason":"Prioritize sustained assurance within the current allocation","limit":"Limited budget remains for unexpected work."},
+  {"id":"D","cost":16000,"name":"Expand resilience across services","reason":"Address shared dependencies through a larger investment","limit":"Work must wait for additional funding approval."},
+  {"id":"E","cost":0,"name":"Defer investment temporarily","reason":"Preserve cash while seeking a short exception","limit":"No funded improvement addresses the exposure."}
+]

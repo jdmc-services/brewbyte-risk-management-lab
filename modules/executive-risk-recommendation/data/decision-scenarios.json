@@ -1,0 +1,8 @@
+{
+  "budget": 12000,
+  "ordersPerHour": 40,
+  "averageOrder": 15,
+  "hours": [1,2,4],
+  "targetMinutes": 60,
+  "followUp": {"duration":85,"age":35}
+}

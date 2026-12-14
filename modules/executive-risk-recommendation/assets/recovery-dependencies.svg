@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 180">
+<title>Ordering and recovery evidence</title>
+<rect width="330" height="180" rx="12" fill="#114b43"/>
+<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="white">
+<text x="165" y="28">Online ordering · ORDER-01</text>
+<text x="165" y="68">Order database · DB-01</text>
+<text x="165" y="108">Backup copies · BKP-01</text>
+<text x="165" y="155">Restore test → Owner decision</text>
+</g>
+<path stroke="#f5c892" stroke-width="2" fill="none" d="M165 34v15m-5-5 5 5 5-5M165 74v15m-5-5 5 5 5-5M165 114v18m-5-5 5 5 5-5"/>
+</svg>
